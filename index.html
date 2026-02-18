@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickleball Performance Platform - Get Your Personalized Report</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="form-header">
+            <h1>Pickleball Performance Platform</h1>
+            <p class="tagline">Let data guide you to your best pickleball game</p>
+        </header>
+
+        <!-- Form -->
+        <form id="intakeForm" class="intake-form">
+            
+            <!-- Section 1: Welcome & Contact -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Welcome to Your Performance Breakthrough</h2>
+                    <p class="section-description">
+                        You're stuck. We get it. Whether you're struggling with consistency, making the same errors repeatedly, 
+                        or just can't seem to move up in rating, data beats guesswork. Every time.
+                    </p>
+                    <p class="section-description">
+                        This intake form helps us create a personalized performance report based on YOUR actual challenges—not generic advice. 
+                        Let's get started.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number <span class="required">*</span></label>
+                    <input type="tel" id="mobile" name="mobile" required>
+                    <small class="help-text">We'll use this to send you updates about your report</small>
+                </div>
+            </section>
+
+            <!-- Section 2: Player Profile -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Tell Us About Your Game</h2>
+                    <p class="section-description">
+                        Understanding where you are in your pickleball journey helps us provide the most relevant insights.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label for="skillLevel">What is your current skill level or rating? <span class="required">*</span></label>
+                    <select id="skillLevel" name="skillLevel" required>
+                        <option value="">Select your skill level...</option>
+                        <option value="2.0">2.0 - Beginner</option>
+                        <option value="2.5">2.5 - Advanced Beginner</option>
+                        <option value="3.0">3.0 - Intermediate</option>
+                        <option value="3.5">3.5 - Advanced Intermediate</option>
+                        <option value="4.0">4.0 - Advanced</option>
+                        <option value="4.5">4.5 - Expert</option>
+                        <option value="5.0+">5.0+ - Professional/Elite</option>
+                        <option value="Not sure">Not sure / Haven't been rated</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="yearsPlaying">How long have you been playing pickleball? <span class="required">*</span></label>
+                    <select id="yearsPlaying" name="yearsPlaying" required>
+                        <option value="">Select duration...</option>
+                        <option value="Less than 6 months">Less than 6 months</option>
+                        <option value="6-12 months">6-12 months</option>
+                        <option value="1-2 years">1-2 years</option>
+                        <option value="2-3 years">2-3 years</option>
+                        <option value="3-5 years">3-5 years</option>
+                        <option value="5+ years">5+ years</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dominantHand">What is your dominant hand? <span class="required">*</span></label>
+                    <select id="dominantHand" name="dominantHand" required>
+                        <option value="">Select...</option>
+                        <option value="Right-handed">Right-handed</option>
+                        <option value="Left-handed">Left-handed</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="playingStyle">How would you describe your current playing style? <span class="required">*</span></label>
+                    <select id="playingStyle" name="playingStyle" required>
+                        <option value="">Select your style...</option>
+                        <option value="Aggressive">Aggressive / Power player (I like to attack and hit hard)</option>
+                        <option value="Balanced">Balanced (Mix of power and finesse)</option>
+                        <option value="Defensive">Defensive / Patient (I prefer to wait for opponents' mistakes)</option>
+                        <option value="Not sure">Not sure / Still developing my style</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Section 3: Playing Context -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Your Playing Habits</h2>
+                    <p class="section-description">
+                        These details help us understand your playing environment and set realistic expectations.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label for="gamesPerWeek">On average, how many games/matches do you play per week? <span class="required">*</span></label>
+                    <select id="gamesPerWeek" name="gamesPerWeek" required>
+                        <option value="">Select frequency...</option>
+                        <option value="1-2">1-2 games per week</option>
+                        <option value="3-4">3-4 games per week</option>
+                        <option value="5-7">5-7 games per week</option>
+                        <option value="8-10">8-10 games per week</option>
+                        <option value="10+">10+ games per week</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="playEnvironment">Where do you primarily play? <span class="required">*</span></label>
+                    <select id="playEnvironment" name="playEnvironment" required>
+                        <option value="">Select environment...</option>
+                        <option value="Indoor only">Indoor only</option>
+                        <option value="Outdoor only">Outdoor only</option>
+                        <option value="Both equal">Both indoor and outdoor (about equal)</option>
+                        <option value="Mostly indoor">Mostly indoor, some outdoor</option>
+                        <option value="Mostly outdoor">Mostly outdoor, some indoor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="partnerType">Who do you typically play with? <span class="required">*</span></label>
+                    <select id="partnerType" name="partnerType" required>
+                        <option value="">Select partner type...</option>
+                        <option value="Same partner">Same partner most of the time</option>
+                        <option value="Few regular partners">A few regular partners (rotate between 2-3 people)</option>
+                        <option value="Different partners">Different partners frequently</option>
+                        <option value="Pickup games">Mostly pickup games with various partners</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="partnerSkill">How would you describe your typical partner's skill level relative to yours? <span class="required">*</span></label>
+                    <select id="partnerSkill" name="partnerSkill" required>
+                        <option value="">Select relative skill...</option>
+                        <option value="Higher">Usually higher skilled than me</option>
+                        <option value="Same">About the same skill level</option>
+                        <option value="Lower">Usually lower skilled than me</option>
+                        <option value="Mixed">Mixed (varies significantly)</option>
+                        <option value="No regular partner">I don't have a regular partner</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Section 4: Performance Challenges -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>What's Holding You Back?</h2>
+                    <p class="section-description">
+                        This is the heart of your personalized report. Be honest and specific—the more detail you provide, 
+                        the better insights we can deliver.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label for="motivation">Why are you interested in getting this performance report? <span class="required">*</span></label>
+                    <textarea id="motivation" name="motivation" rows="4" required></textarea>
+                    <small class="help-text">Examples: "I'm stuck at 3.5 and can't seem to improve," "I keep losing to players I should beat," "I want to understand what I'm doing wrong"</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="mainIssues">What are the 2 main issues you believe are holding you back from progressing? <span class="required">*</span></label>
+                    <textarea id="mainIssues" name="mainIssues" rows="4" required></textarea>
+                    <small class="help-text">Be specific. Examples: "I hit too many balls into the net," "I can't seem to win points at the kitchen line," "My third shot drops are inconsistent"</small>
+                </div>
+
+                <div class="form-group">
+                    <label>What 1-2 shots are causing you the most unforced and forced errors? <span class="required">*</span></label>
+                    <small class="help-text">Select up to 2 shots</small>
+                    <div class="checkbox-group" id="problemShots">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Serve"> Serve
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Return of serve"> Return of serve
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Third shot drop"> Third shot drop
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Third shot drive"> Third shot drive
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Dinks (forehand)"> Dinks (forehand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Dinks (backhand)"> Dinks (backhand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Volleys (forehand)"> Volleys (forehand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Volleys (backhand)"> Volleys (backhand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Overhead/Smash"> Overhead/Smash
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Resets"> Resets (defensive shots from mid-court)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Lobs"> Lobs
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Drives (forehand)"> Drives from baseline (forehand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Drives (backhand)"> Drives from baseline (backhand)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Transition shots"> Transition shots (moving to kitchen)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="problemShots" value="Other"> Other
+                        </label>
+                    </div>
+                    <div id="problemShotsError" class="error-message"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="biggestFrustration">What is your biggest frustration with your current game?</label>
+                    <textarea id="biggestFrustration" name="biggestFrustration" rows="3"></textarea>
+                    <small class="help-text">This could be technical, mental, strategic, or anything else that's bothering you about your performance</small>
+                </div>
+            </section>
+
+            <!-- Section 5: Goals & Preferences -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Where Do You Want to Go?</h2>
+                    <p class="section-description">
+                        Let's align your report with your goals and learning preferences.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label>What are your primary goals for the next 90 days? <span class="required">*</span></label>
+                    <small class="help-text">Select all that apply</small>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Reduce unforced errors"> Reduce unforced errors
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Improve shot consistency"> Improve shot consistency
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Better strategy"> Develop better strategy and court positioning
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Improve specific shots"> Improve specific shots (serve, dink, volley, etc.)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Increase win rate"> Increase win rate
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Move up in rating"> Move up in rating/skill level
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Win tournament"> Win a tournament or competitive event
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Play confidently"> Play more confidently
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Partner communication"> Better partner communication
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="goals" value="Other"> Other
+                        </label>
+                    </div>
+                    <div id="goalsError" class="error-message"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="practiceTime">How much time can you dedicate to focused practice (not just playing) each week? <span class="required">*</span></label>
+                    <select id="practiceTime" name="practiceTime" required>
+                        <option value="">Select practice time...</option>
+                        <option value="Less than 1 hour">Less than 1 hour per week</option>
+                        <option value="1-2 hours">1-2 hours per week</option>
+                        <option value="3-4 hours">3-4 hours per week</option>
+                        <option value="5-6 hours">5-6 hours per week</option>
+                        <option value="7+ hours">7+ hours per week</option>
+                        <option value="No separate practice">I don't have time for separate practice (only play games)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferredFormat">How do you prefer to receive and consume information? <span class="required">*</span></label>
+                    <select id="preferredFormat" name="preferredFormat" required>
+                        <option value="">Select format...</option>
+                        <option value="Visual">Visual (infographics, charts, heat maps - show me the data)</option>
+                        <option value="Written">Written (detailed written report - I want all the details)</option>
+                        <option value="Audio">Audio (podcast-style audio report - tell me what to do)</option>
+                        <option value="All formats">All formats (I want everything)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="trackingExperience">Have you tracked your pickleball performance before? <span class="required">*</span></label>
+                    <select id="trackingExperience" name="trackingExperience" required>
+                        <option value="">Select...</option>
+                        <option value="Yes, extensively">Yes, extensively (I track stats regularly)</option>
+                        <option value="Yes, occasionally">Yes, occasionally (I've tried tracking a few times)</option>
+                        <option value="No, never">No, never (This would be my first time)</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="trackingMethodGroup" style="display: none;">
+                    <label>If you've tracked before, what method did you use?</label>
+                    <small class="help-text">Select all that apply</small>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Mobile app"> Mobile app
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Spreadsheet"> Spreadsheet (Excel/Google Sheets)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Paper notes"> Paper notes
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Video review"> Video review
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Mental notes"> Mental notes only
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="trackingMethod" value="Other"> Other
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: Thank You -->
+            <section class="form-section thank-you-section">
+                <div class="section-header">
+                    <h2>You're All Set!</h2>
+                    <p class="section-description">
+                        Thank you for completing this intake form. Here's what happens next:
+                    </p>
+                    <ol class="next-steps">
+                        <li>We'll analyze your responses and create your personalized performance report</li>
+                        <li>You'll receive your report within 5-7 business days via email</li>
+                        <li>Your report will include:
+                            <ul>
+                                <li>Your top 2 "killer errors" and specific fixes</li>
+                                <li>Shot balance analysis and recommendations</li>
+                                <li>Strategic insights based on your playing style</li>
+                                <li>A customized 90-day practice plan</li>
+                                <li>Recommended drills targeting your specific issues</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <p class="section-description">
+                        <strong>Let data guide you to your best pickleball game.</strong>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Submit Button -->
+            <div class="form-actions">
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    Submit My Information
+                </button>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </form>
+
+        <!-- Success Message (hidden initially) -->
+        <div id="successMessage" class="success-container" style="display: none;">
+            <div class="success-content">
+                <h2>✓ Thank You!</h2>
+                <p>Your intake form has been submitted successfully.</p>
+                <p>We're excited to help you break through your performance plateau. You'll receive your personalized Pickleball Performance Report within 5-7 business days at the email address you provided.</p>
+                <p>In the meantime, keep playing and stay focused on your goals!</p>
+                <p class="signature">— The Pickleball Performance Platform Team</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
